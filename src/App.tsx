@@ -1,7 +1,9 @@
+import BentoContainer from "./components/BentoContainer";
+
 function App() {
   return (
-    <div className="bg-red-500">
-      <h1>Hello, World!</h1>
+    <div className="flex flex-col items-center justify-center min-h-screen">
+      <BentoContainer />
     </div>
   );
 }

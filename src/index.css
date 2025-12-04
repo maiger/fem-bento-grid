@@ -16,5 +16,9 @@
 }
 
 body {
-  @apply bg-secondary-100 text-lg font-dmsans;
+  @apply bg-gray-100 text-lg font-dmsans;
+}
+
+.panel {
+  @apply rounded-xl;
 }

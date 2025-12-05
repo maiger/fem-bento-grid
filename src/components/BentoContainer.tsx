@@ -1,7 +1,7 @@
 function BentoContainer() {
   return (
-    <div className="grid grid-cols-4 grid-rows-[auto_80px_auto_auto] gap-8 w-340 m-12">
-      <div className="panel col-start-2 col-span-2 flex flex-col justify-center content-end bg-primary-500">
+    <div className="grid grid-cols-1 md:grid-cols-4 md:grid-rows-[auto_80px_auto_auto] gap-8 max-w-340 m-12">
+      <div className="panel md:col-start-2 md:col-span-2 flex flex-col justify-center content-end bg-primary-500">
         <h1 className="text-center mt-10">
           Social Media <span className="text-secondary-500">10x</span>
           <em> Faster </em>
@@ -17,7 +17,7 @@ function BentoContainer() {
         </p>
       </div>
 
-      <div className="panel col-start-2 row-start-2 row-span-2 bg-white overflow-hidden">
+      <div className="panel md:col-start-2 md:row-start-2 md:row-span-2 bg-white overflow-hidden">
         <img
           className="w-100 max-w-none"
           src="/src/assets/images/illustration-multiple-platforms.webp"
@@ -26,7 +26,7 @@ function BentoContainer() {
         <h2>Manage multiple accounts and platforms.</h2>
       </div>
 
-      <div className="panel col-start-3 row-start-2 row-span-2 bg-secondary-500 h-80 overflow-hidden">
+      <div className="panel md:col-start-3 md:row-start-2 md:row-span-2 bg-secondary-500 h-80 overflow-hidden">
         <h2>Maintain a consistent posting schedule.</h2>
         <img
           className=""
@@ -35,7 +35,7 @@ function BentoContainer() {
         />
       </div>
 
-      <div className="panel col-start-4 row-span-3 overflow-hidden bg-primary-100">
+      <div className="panel md:col-start-4 md:row-span-3 overflow-hidden bg-primary-100">
         <h2>Schedule to social media.</h2>
         <img
           className="w-110 max-w-none"
@@ -48,9 +48,9 @@ function BentoContainer() {
         </p>
       </div>
 
-      <div className="panel col-start-3 row-start-4 col-span-2 flex bg-primary-500">
+      <div className="panel md:col-start-3 md:row-start-4 md:col-span-2 flex flex-col md:flex-row bg-primary-500">
         <img
-          className="w-full"
+          className="w-2/3 md:w-full self-center mb-8 md:mb-0"
           src="/src/assets/images/illustration-grow-followers.webp"
           alt="Grow Followers"
         />
@@ -59,7 +59,7 @@ function BentoContainer() {
         </h2>
       </div>
 
-      <div className="panel col-start-2 row-start-4 bg-white">
+      <div className="panel md:col-start-2 md:row-start-4 bg-white">
         <h2>
           <span className="text-6xl">&gt;56%</span>
         </h2>
@@ -71,7 +71,7 @@ function BentoContainer() {
         />
       </div>
 
-      <div className="panel col-start-1 row-start-1 row-span-2 mt-4 bg-secondary-100">
+      <div className="panel md:col-start-1 md:row-start-1 md:row-span-2 mt-4 bg-secondary-100">
         <h2>
           Create and schedule content
           <span className="text-primary-500">
@@ -79,15 +79,16 @@ function BentoContainer() {
           </span>
         </h2>
         <img
-          className="w-4/5 m-auto"
+          className="w-2/3 md:w-4/5 md:m-auto"
           src="/src/assets/images/illustration-create-post.webp"
           alt="Create Post"
         />
       </div>
 
-      <div className="panel col-start-1 row-start-3 row-span-2 flex flex-col justify-between bg-secondary-500">
+      <div className="panel md:col-start-1 md:row-start-3 md:row-span-2 flex flex-col justify-between bg-secondary-500">
         <h2>Write your content using AI.</h2>
         <img
+          className="w-2/3 md:w-full"
           src="/src/assets/images/illustration-ai-content.webp"
           alt="AI Content"
         />

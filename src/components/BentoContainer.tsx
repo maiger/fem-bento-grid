@@ -1,3 +1,12 @@
+import imgFiveStars from "../assets/images/illustration-five-stars.webp";
+import imgPlatforms from "../assets/images/illustration-multiple-platforms.webp";
+import imgConsistentSchedule from "../assets/images/illustration-consistent-schedule.webp";
+import imgSchedulePosts from "../assets/images/illustration-schedule-posts.webp";
+import imgFollowers from "../assets/images/illustration-grow-followers.webp";
+import imgAudienceGrowth from "../assets/images/illustration-audience-growth.webp";
+import imgCreatePost from "../assets/images/illustration-create-post.webp";
+import imgAIContent from "../assets/images/illustration-ai-content.webp";
+
 function BentoContainer() {
   return (
     <div className="grid grid-cols-1 md:grid-cols-4 md:grid-rows-[auto_80px_auto_auto] gap-8 max-w-340 m-12">
@@ -9,7 +18,7 @@ function BentoContainer() {
         </h1>
         <img
           className="w-50 self-center"
-          src="/src/assets/images/illustration-five-stars.webp"
+          src={imgFiveStars}
           alt="Five stars rating"
         />
         <p className="text-center text-white mb-10">
@@ -20,7 +29,7 @@ function BentoContainer() {
       <div className="panel md:col-start-2 md:row-start-2 md:row-span-2 bg-white overflow-hidden">
         <img
           className="w-100 max-w-none"
-          src="/src/assets/images/illustration-multiple-platforms.webp"
+          src={imgPlatforms}
           alt="Multiple Platforms"
         />
         <h2>Manage multiple accounts and platforms.</h2>
@@ -30,7 +39,7 @@ function BentoContainer() {
         <h2>Maintain a consistent posting schedule.</h2>
         <img
           className=""
-          src="/src/assets/images/illustration-consistent-schedule.webp"
+          src={imgConsistentSchedule}
           alt="Consistent Schedule"
         />
       </div>
@@ -39,7 +48,7 @@ function BentoContainer() {
         <h2>Schedule to social media.</h2>
         <img
           className="w-110 max-w-none"
-          src="/src/assets/images/illustration-schedule-posts.webp"
+          src={imgSchedulePosts}
           alt="Schedule Posts"
         />
         <p className="mt-4">
@@ -51,7 +60,7 @@ function BentoContainer() {
       <div className="panel md:col-start-3 md:row-start-4 md:col-span-2 flex flex-col md:flex-row bg-primary-500">
         <img
           className="w-2/3 md:w-full self-center mb-8 md:mb-0"
-          src="/src/assets/images/illustration-grow-followers.webp"
+          src={imgFollowers}
           alt="Grow Followers"
         />
         <h2 className="text-white self-center">
@@ -66,7 +75,7 @@ function BentoContainer() {
         <p>faster audience growth</p>
         <img
           className="mt-8 w-50"
-          src="/src/assets/images/illustration-audience-growth.webp"
+          src={imgAudienceGrowth}
           alt="Audience Growth"
         />
       </div>
@@ -80,18 +89,14 @@ function BentoContainer() {
         </h2>
         <img
           className="w-2/3 md:w-4/5 md:m-auto"
-          src="/src/assets/images/illustration-create-post.webp"
+          src={imgCreatePost}
           alt="Create Post"
         />
       </div>
 
       <div className="panel md:col-start-1 md:row-start-3 md:row-span-2 flex flex-col justify-between bg-secondary-500">
         <h2>Write your content using AI.</h2>
-        <img
-          className="w-2/3 md:w-full"
-          src="/src/assets/images/illustration-ai-content.webp"
-          alt="AI Content"
-        />
+        <img className="w-2/3 md:w-full" src={imgAIContent} alt="AI Content" />
       </div>
     </div>
   );
